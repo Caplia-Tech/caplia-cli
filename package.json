@@ -1,0 +1,46 @@
+{
+  "name": "caplia",
+  "version": "0.1.0",
+  "description": "Caplia on the command line. Built for AI agents and humans alike.",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "caplia": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=18.17"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Caplia-Tech/caplia-cli.git"
+  },
+  "homepage": "https://docs.venture.caplia.ai",
+  "bugs": {
+    "url": "https://github.com/Caplia-Tech/caplia-cli/issues"
+  },
+  "keywords": [
+    "caplia",
+    "cli",
+    "ai-agents",
+    "venture",
+    "fundraising",
+    "pitch-deck"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "prepublishOnly": "npm run build",
+    "build": "tsc",
+    "check:contract": "node scripts/check-contract.mjs",
+    "test": "npm run build && node --test test/"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "typescript": "^5.5.0"
+  }
+}

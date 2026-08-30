@@ -16,6 +16,12 @@ a CI runner) can use Caplia with zero client configuration.
 npm install -g caplia   # or: npx caplia <command>
 ```
 
+Or via Homebrew:
+
+```bash
+brew install caplia-tech/tap/caplia
+```
+
 ## Auth
 
 ```bash
